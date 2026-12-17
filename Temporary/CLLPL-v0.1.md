@@ -94,7 +94,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.11 "Licensee" "You" is the Entity that is subject to this license
 
-1.12 "Host" is defined as the service of providing the infrastructure allowing one to Access a Work including indirectly, excluding passive transmission providers such as but not limited to ISP, CDN ,or any other infrastructure that facilitates transmission irrespective of the Covered Works existence [hello affero]
+1.12 "Host" is defined as the service of providing the infrastructure allowing one to Access a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
 
 1.13 "Hex" is defined by the hexadecimal numeral system also known as Base-16 or 2^4 where each digit can contain values 0123456789ABCDEF where A to F represents decimal values 10 to 15
 
@@ -118,7 +118,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 ## 3 License pestilence to Users Contributors and Derivative Work
 3.1 Whenever an Entity exercises their right as explained in 2.3 any downstream Entity automatically receives an irrevocable(subject to section 4) and perpetual license to, distribute, importation, dissemination, modification, share, transform licensed Work provided terms and conditions are met by said Entity or downstream Entity
 
-3.2 If You exercises their rights to distribute, make available, share, Host or make Derivative Work, as outlined in 2.3, the Licensee must release the entirety of such Work or Derivative Works under this exact license
+3.2 If You exercises their rights to distribute, make available, share, Host or make Derivative Work, as outlined in 2.3, the Licensee must release the entirety of such Work or Derivative Works under CLLPL-v0.1 or CLLPL-v0.1-cn
 
 3.3 You may not impose any further restrictions on the exercise of the rights granted or affirmed under this License. For example, You may not impose a Sale for exercise of rights granted under this License
 
@@ -181,4 +181,4 @@ No its not freedom, freedom needs free will, and since information is free in th
 
 They can call this "non free" all they want, I dont mind, and I am not the one who is forcing people to read manifestos by placing the manifesto up top as a preamble which coincidentally because of how files and human reading work being from TOP TO BOTTOM means people would end up reading the manifesto before the parts they came for... being the actual agreements and terms and conditions, its a Postamble because I want to let people have the free will to ignore the postamble, just like how im not the one that permits putting up walls to restrict other peoples free will "just dont visit us", the "informed" in informed consent stands for information for a reason... which is also why the TLDR exist as one shouldnt be forced to read legalese just to understand how something Work in spirit if they are not a lawyer, and they also have the and free will to reject my opinions hence 5.6 exist unlike... certain... organizations
 
-This will finish what FSF started in spirit, none shall take away the gift of the internet and what its fundamental architecture champions... copying distributing and sharing, crayon is made from paraffin, paraffin means "too little(parum), affinity (affinis)", this is the fluorine to the other licenses crayon and paraffin, the bonds fluorine makes are the strongest of all, they do not embody the internet enough
+This will finish what FSF started in spirit, none shall take away the gift of the internet and what its fundamental architecture champions... copying distributing and sharing, crayon is made from paraffin, paraffin means "too little(parum), affinity (affinis)", this is the fluorine to the other licenses crayon and paraffin, the bonds fluorine makes are the strongest of all, they do not have enough affinity with the internet

@@ -95,7 +95,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.11 "Licensee" "You" is the entity that is subject to this license
 
-1.12 "Host" is defined as the service of providing the infrastructure allowing one to Access a Work including indirectly [hello affero]
+1.12 "Host" is defined as the service of providing the infrastructure allowing one to Access a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
 
 1.13 "Hex" is defined by the hexadecimal numeral system also known as Base-16 or 2^4 where each digit can contain values 0123456789ABCDEF where A to F represents 10 to 15
 
@@ -119,13 +119,13 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 ## 3 License pestilence to Users contributors and Derivative Work
 3.1 Whenever an entity exercises their right as explained in 2.3 any downstream entity automatically receives an irrevocable(subject to section 4) and perpetual license to, distribute, importation, dissemination, modification, share, transform Licensed Works provided terms and conditions are met by said entity or downstream entity
 
-3.2 If You exercises their rights to distribute, make available, share, Host or make Derivative Work, as outlined in 2.3, the Licensee must release the entirety of such Work or Derivative Works under this exact license or CLLPL-v0.1
+3.2 If You exercises their rights to distribute, make available, share, Host or make Derivative Work, as outlined in 2.3, the Licensee must release the entirety of such Work or Derivative Works under LCLLPL-v0.1, LCLLPL-v0.1-cn , CLLPL-v0.1 or CLLPL-v0.1-cn
 
 3.3 You may not impose any further restrictions on the exercise of the rights granted or affirmed under this License. For example, You may not impose a Sale for exercise of rights granted under this License
 
 3.4 You may not initiate litigation which includes a cross-claim or counterclaim in a lawsuit, allege that any patent is infringed by Hosting, distributing, making,or using the Work or any portion of it.
 
-3.5 Notwithstanding 3.2, if a Licensed Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Host Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
+3.5 Notwithstanding 3.2, if a Licensed Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Parent Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
 
 ## 4 Termination
 4.1 This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. 
@@ -184,4 +184,4 @@ No its not freedom, freedom needs free will, and since information is free in th
 
 They can call this "non free" all they want, I dont mind, and I am not the one who is forcing people to read manifestos by placing the manifesto up top as a preamble which coincidentally because of how files and human reading Work being from TOP TO BOTTOM means people would end up reading the manifesto before the parts they came for... being the actual agreements and terms and conditions, its a Postamble because I want to let people have the free will to ignore the postamble, just like how im not the one that permits putting up walls to restrict other peoples free will "just dont visit us", the "informed" in informed consent stands for information for a reason... which is also why the TLDR exist as one shouldn't be forced to read legalese just to understand how something Works in spirit if they are not a lawyer, and they also have the and free will to reject my opinions hence 5.6 exist unlike... certain... organizations, im also not the one forcing people to cross reference another license in order to understand the license they are trying to read
 
-This will finish what FSF started in spirit, none shall take away the gift of the internet and what its fundamental architecture champions... copying distributing and sharing, crayon is made from paraffin, paraffin means "too little(parum), affinity (affinis)", this is the fluorine to the other licenses crayon and paraffin, the bonds fluorine makes are the strongest of all, they do not embody the internet enough
+This will finish what FSF started in spirit, none shall take away the gift of the internet and what its fundamental architecture champions... copying distributing and sharing, crayon is made from paraffin, paraffin means "too little(parum), affinity (affinis)", this is the fluorine to the other licenses crayon and paraffin, the bonds fluorine makes are the strongest of all, they do not have enough affinity with the internet
