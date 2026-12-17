@@ -61,19 +61,21 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.1 "Work" or "Works" is defined as any and all creations subjected to copyright law or similar rights (including but not limited to neighboring rights and database rights)
 
-1.1a "Preferred Form Of Work For Modification" is the form of Work primarily used for modification of the Constitution of the Work (for example source code of an app, or .blend), this may be but not always be the same as the "Preferred Form Of Work For Distribution", which is defined as the form of Work primarily Accessed (for example a .exe of the aforementioned app or .png of the aforementioned .blend)
+1.1a "Preferred Form Of Work For Modification" is the form of Work primarily used for modification of the Essence of the Work (for example source code of an app, or .blend), this may be but not always be the same as the "Preferred Form Of Work For Distribution", which is defined as the form of Work primarily Accessed (for example a .exe of the aforementioned app or .png of the aforementioned .blend)
 
-1.1b "Licensed Work" "Covered Works" is defined as Works that is licensed under this license by the Licensor
+1.1b "Licensed Work" "Covered Works" is defined as Works that is Licensed under this license by the Licensor
 
 1.1c "Licensor" includes the entity that applied this license to the Licensed Work as well as any downstream Licensee who, Host, distributes or makes available any Covered Work or Derivative Work with respect to their contributions to such Works
 
 1.2 "User" is defined as any entity who Access any Work or Derivative Work
 
-1.3 "Constitution" is the structural/underlying/embedded aspect of the Work (such as the code of software, the software in a smart heater and the heater's own tangible corporeal form) which could include but not limited to structure, design, tangible assembly, but does not include possible permutation given the as is Constitution (such as the gaining of virtual intangible gems in an application or the ability to turn on the heater in a car), such permutations that do not modify the Constitution of the Work is defined as "Alterations"
+1.3 "Essence" is the structural/underlying/embedded aspect of the Work (such as the code of software, the software in a smart heater and the heater's own tangible corporeal form) which could include but not limited to structure, design, tangible assembly, but does not include possible permutation given the as is Essence (such as the gaining of virtual intangible gems in an application or the ability to turn on the heater in a car), such permutations that do not modify the Essence of the Work is defined as "Alterations"
 
-1.4 "Derivative Work" is any Work containing elements or aspects of the Licensed Work in question in its Constitution or ability
+1.4 "Derivative Work" is any Work containing elements or aspects of the Licensed Work in question in its Essence or ability
 
-1.5 "Access" or "Accessed" is the ability of one to interact with, modify, distribute, make derivatives of, or otherwise utilize the Work or Derivative Work or components of the Work or Derivative Work
+1.5 "Access" or "Accessed" is the ability of an Entity to interact with, modify, distribute, make Derivatives of, or otherwise utilize the Covered Work
+
+1.5a "Ingress" or "Ingressed" is a subtype of Access which is the ability of an Entity to interact with or utilize the Covered Work
 
 1.6 "Sale", “Sell,” “selling,” or “sold,’’ includes the exchange of Access for monetary or other valuable considerations, and/or the selling, renting, releasing, disclosing, disseminating, making available, transferring, or otherwise communicating orally, in writing, or by electronic or other means, a User's personal information or biometrics by the Licensee or Licensor to a third party for monetary or other valuable consideration
 
@@ -82,6 +84,8 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 1.6b "Transaction" is a special case of a Sale whereby it is the exchange of Access for monetary or other valuable considerations
 
 1.7 "Obstructions" are any barriers which presence impedes or obfuscate the Access of a Work or Derivative Work which involve a Sale in its existence or which mandate providing biometric or personal information not technically necessary for Access (for example forced accounts, paywalls etc count but not optional accounts where Access is still available regardless, mandatory impediments(such as for example whitelisting Users for a multiplayer game server) are also allowed provided they do not constitute a Sale)
+
+1.7a "Barricades" are a subtype of Obstructions that concerns with the special case of Access of Ingress specifically rather than Access in general
 
 1.8 "Free" is defined as Access of a Work with lack thereof of a Sale as a requirement of Access
 
@@ -95,7 +99,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.11 "Licensee" "You" is the entity that is subject to this license
 
-1.12 "Host" is defined as the service of providing the infrastructure allowing one to Access a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
+1.12 "Host" is defined as the service of providing the infrastructure allowing a User to Access a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
 
 1.13 "Hex" is defined by the hexadecimal numeral system also known as Base-16 or 2^4 where each digit can contain values 0123456789ABCDEF where A to F represents 10 to 15
 
@@ -104,17 +108,19 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 2.2 Subject to the terms of conditions of this public license the Licensor or Contributor hereby grants the Licensee royalty free , non exclusive, irrevocable(subject to section 4) and perpetual Patent License to, distribute, importation, dissemination, modification, Host, share, transform, mashup, remix, recombobulate, combine, merge, forge, make, use, Licensed Works provided the terms and conditions are met where such License applies only to those patent claims licensable by such Contributor or Licensor that are necessarily infringed by their Licensed Work or Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted
 
-2.3 Whenever a Licensed Works and Derivative Works is distributed / Hosted beyond private use must be distributed/Accessed for Free, if the Work in question has a Preferred Form Of Work For Modification that differs from Preferred Form Of Work For Distribution it must also be distributed/Accessed for Free and may not impose any Obstructions
+2.3 Whenever Licensed Works and/or Derivative Works is distributed / Hosted beyond private use must be distributed/Accessed for Free, if the Work in question has a Preferred Form Of Work For Modification that differs from Preferred Form Of Work For Distribution it must also be distributed/Accessed for Free and may not impose any Obstructions
 
-2.4 However if the Licensed Work or Derivative Work is of tangible corporeal Constitution (such as books, usb sticks, cassette tape etc) the Licensee is allowed to conduct a transaction to recuperate the lost tangible corporeal value of the material used and labor or overhead used to create said Licensed Work or Derivative Work and the transportation cost of such tangible corporeal Constitution incurred during the transport process, and if said Derivative Work or Licensed Work total Constitution is the combination of tangible corporeal Constitution component and intangible Constitution component(such as code) combined, the intangible component of the Constitution must be made available as outlined in 2.3
+2.3a Whenever Licensed Work and/or Derivative Works is Hosted beyond private use it must be Ingressed for Free and may not impose any Barricades, if the Work in question has a preferred form of Work for modification that differs from preferred form of Work for distribution it must also be distributed/Accessed for Free and may not impose any Obstructions, However you are NOT required to distribute any data associated with the Work as long as it does not makeup part of the Essence (such as but not limited to User account data or passwords, save states of a video game server or player, any diagnostic data collected etc)
+
+2.4 However if the Licensed Work or Derivative Work is of tangible corporeal Essence (such as books, usb sticks, cassette tape etc) the Licensee is allowed to conduct a transaction to recuperate the lost tangible corporeal value of the material used and labor or overhead used to create said Licensed Work or Derivative Work and the transportation cost of such tangible corporeal Essence incurred during the transport process, and if said Derivative Work or Licensed Work total Essence is the combination of tangible corporeal Essence component and intangible Essence component(such as code) combined, the intangible component of the Essence must be made available as outlined in 2.3
 
 2.5 If the Licensed Work or Derivative Work is distributed on a platform whereby the platform's operation mandates the presence of obstructions such that it is not controlled nor directed by the distributor and such obstructions exist irrespective of the presence of such Works on such platform (such as youtube ads in a video or modrinth banner ad next to a mod, or needing a microsoft account that has purchased minecraft to play, which does not for example include putting a mod behind adf.ly or linkvertise or other third or first party ad gate as that is directed by the distributor), the distributor/creator of such Licensed Works or Derivative Works is permitted to gain valuable considerations without termination of this license from such obstructions even if said obstructions would otherwise violate 2.3, however the Access of such Licensed Works or Derivative Works must still be distributed for gratis once platform Obstructions are considered
 
 2.6 Acceptance of donations by distributors or creators of Licensed Work or Derivative Work may be permitted provided the following conditions of 2.6a and 2.6b are met
-2.6a The donation does not lead to an Alteration of the Licensed Work or Derivative Works(but leading to a change in Constitution such as adding a thank you wall provided everyone can Access is allowed)
+2.6a The donation does not lead to an Alteration of the Licensed Work or Derivative Works(but leading to a change in Essence such as adding a thank you wall provided everyone can Access is allowed)
 2.6b The donation does not prohibit the Access of parts of or the entirety of the Licensed Work or Derivative Work
 
-2.7 In consideration of any Licensed Work or covered Work or Derivative Work, the Licensor covenants to comply with the obligations, rights and prohibitions of 2.3 to 2.6 where the Licensor's rights are same as the Licensee as outlined above. The Licensor irrevocably waives the right to dual license, relicense, force contributors to sign copyright license agreements [till death do us part from freedom, memento hanc linguam goetiae, 自由意志不會死!!!]
+2.7 In consideration of any Licensed Work or covered Work or Derivative Work, the Licensor covenants to comply with the obligations, rights and prohibitions of 2.3 to 2.6 where the Licensor's rights are same as the Licensee as outlined above. The Licensor irrevocably waives the right to dual license, relicense, force contributors to sign copyright license agreements [till death do us part from freedom in terrorem, conscius sum hanc goetiam paradoxam esse, 自由意志不會死!!!]
 
 ## 3 License pestilence to Users contributors and Derivative Work
 3.1 Whenever an entity exercises their right as explained in 2.3 any downstream entity automatically receives an irrevocable(subject to section 4) and perpetual license to, distribute, importation, dissemination, modification, share, transform Licensed Works provided terms and conditions are met by said entity or downstream entity
@@ -125,10 +131,10 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 3.4 You may not initiate litigation which includes a cross-claim or counterclaim in a lawsuit, allege that any patent is infringed by Hosting, distributing, making,or using the Work or any portion of it.
 
-3.5 Notwithstanding 3.2, if a Licensed Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Parent Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
+3.5 Notwithstanding 3.2, if a Licensed Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Parent Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still Licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
 
 ## 4 Termination
-4.1 This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. 
+4.1 This Public License applies for the term of the Copyright and Similar Rights Licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. 
 
 4.2 Where Your right to use the Licensed Work has terminated under 4.1, it reinstates automatically as of the date the violation is cured, provided it is cured within 30 days of Your discovery of the violation or upon express reinstatement by the Licensor 
 
@@ -161,7 +167,7 @@ FSF claims to say that they are speaking for freedom not free beer where quote f
 
 >We want to invite everyone to use the GNU system, including businesses and their Workers. That requires allowing commercial use. We hope that free replacement programs will supplant comparable proprietary programs, but they can't do that if businesses are forbidden to use them. We want commercial products that contain software to include the GNU system, and that would constitute commercial distribution for a price. Commercial development of free software is no longer unusual; such free commercial software is very important. Paid, professional support for free software fills an important need.
 
->Thus, to exclude commercial use, commercial development or commercial distribution would hobble the free software community and obstruct its path to success. We must conclude that a program licensed with such restrictions does not qualify as free software.
+>Thus, to exclude commercial use, commercial development or commercial distribution would hobble the free software community and obstruct its path to success. We must conclude that a program Licensed with such restrictions does not qualify as free software.
 
 >A free program must offer the four freedoms to any would-be User that obtains a copy of the software, who has complied thus far with the conditions of the free license covering the software in any previous distribution of it. Putting some of the freedoms off limits to some Users, or requiring that Users pay, in money or in kind, to exercise them, is tantamount to not granting the freedoms in question, and thus renders the program nonfree. 
 >> -Free Software Foundation"
