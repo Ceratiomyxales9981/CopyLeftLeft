@@ -192,4 +192,4 @@ They can call this "non free" all they want, I dont mind, and I am not the one w
 
 This will finish what FSF started in spirit, none shall take away the gift of the internet and what its fundamental architecture champions... copying distributing and sharing, crayon is made from paraffin, paraffin means "too little(parum), affinity (affinis)", this is the fluorine to the other licenses crayon and paraffin, the bonds fluorine makes are the strongest of all, they do not have enough affinity with the internet
 
-Also uhh tell ErikMcClure I say hi ^w^, even if it ends up on bad-licenses repo, If u see this Erik have a good day, also for any licensors, memento in terrorem of 2.7 \\(ﾟ∀ﾟ)/
+[Also uhh tell ErikMcClure I say hi ^w^, even if it ends up on bad-licenses repo, If u see this Erik have a good day, also for any licensors, memento in terrorem of 2.7 \\(ﾟ∀ﾟ)/]
