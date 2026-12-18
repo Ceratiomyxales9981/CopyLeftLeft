@@ -119,7 +119,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 2.6a The donation does not lead to an Alteration of the Licensed work or Derivative Work(but leading to a change in Essence such as adding a thank you wall provided everyone can Access is allowed)
 2.6b The donation does not prohibit the Access of parts of or the entirety of the Licensed Work or Derivative Work
 
-2.7 In consideration of any Licensed Work or Covered Work or Derivative Work, the Licensor covenants to comply with the obligations, rights and prohibitions of 2.3 to 2.6 where the licensor's rights are same as the Licensee as outlined above. The Licensor irrevocably waives the right to dual license, relicense, force Contributors to sign copyright license agreements [till death do us part from freedom in terrorem, conscius sum hanc goetiam paradoxam esse, 無論雨怎麼打 自由意志會開花!!!] 
+2.7 In consideration of any Licensed Work or Covered Work or Derivative Work, the Licensor covenants to comply with the obligations, rights and prohibitions of 2.3 to 2.6 where the licensor's rights are same as the Licensee as outlined above. The Licensor irrevocably waives the right to dual license, relicense, force Contributors to sign copyright license agreements [till death do us part from freedom in terrorem, conscius sum hanc goetiam paradoxam esse, 無論雨怎麼打 自由意志會開花!!!]
 
 ## 3 License pestilence to Users Contributors and Derivative Work
 3.1 Whenever an Entity exercises their right as explained in 2.3 any downstream Entity automatically receives an irrevocable(subject to section 4) and perpetual license to, distribute, importation, dissemination, modification, share, transform Licensed Work provided terms and conditions are met by said Entity or downstream Entity
