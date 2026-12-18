@@ -8,7 +8,7 @@ Everyone is permitted to copy and distribute verbatim copies of this license doc
 2. [Foreword](#foreword)
 3. [1 Definitions](#1-definitions)
 4. [2 License Permissions and Conditions](#2-license-permissions-and-conditions)
-5. [3 License pestilence to users contributors and Derivative work](#3-license-pestilence-to-users-contributors-and-Derivative-work)
+5. [3 License Pestilence To Users Contributors And Derivative Work](#3-license-pestilence-to-users-contributors-and-Derivative-work)
 6. [4 Termination](#4-termination)
 7. [5 Interpretation](#5-interpretation)
 8. [6 Disclaimer of warranty and limitation of liability](#6-disclaimer-of-warranty-and-limitation-of-liability)
