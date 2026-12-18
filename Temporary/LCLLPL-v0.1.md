@@ -131,7 +131,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 3.4 You may not initiate litigation which includes a cross-claim or counterclaim in a lawsuit, allege that any patent is infringed by Hosting, distributing, making,or using the Work or any portion of it.
 
-3.5 Notwithstanding 3.2, if a Licensed Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Parent Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
+3.5 Notwithstanding 3.2, if a Parent Work or combined Work merely is loading, interfacing with or triggering Alterations to Licensed Work or Derivative Work (for example minecraft loading a minecraft mod where the mod has LCLLPL, or GNOME shell loading a GNOME extension [because gnome doesn't know what good UX is and people need to rely on volunteers to add basic features]), the Parent Work or Combined Work does not constitute Derivative Work, provided the Licensed Work or Derivative Work itself is still licensed under LCLLPL or CLLPL [the L stands for any loophole hunters take the L]
 
 ## 4 Termination
 4.1 This Public License applies for the term of the Copyright and Similar Rights licensed here. However, if You fail to comply with this Public License, then Your rights under this Public License terminate automatically. 
