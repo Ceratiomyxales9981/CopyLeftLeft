@@ -82,7 +82,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.6b "Transaction" is a special case of a Sale whereby it is the exchange of Access for monetary or other valuable considerations
 
-1.7 "Obstructions" are any barriers which presence impedes or obfuscate the Access of a Work or Derivative Work which involve a Sale in its existence or which mandate providing biometric or personal information not technically necessary for Access (for example forced accounts, paywalls etc count but not optional accounts where Access is still available regardless, mandatory impediments(such as for example whitelisting users for a multiplayer game server) are also allowed provided they do not constitute a Sale)
+1.7 "Obstructions" are any barriers which presence impedes or obfuscate the Access of a Work or Derivative Work which involve a Sale in its existence or which mandate providing biometric or personal information not technically necessary for Access (for example forced accounts mandating email or birthdate, paywalls etc count but not optional accounts where Access is still available regardless, mandatory impediments {such as but not limited to for example whitelisting users for a multiplayer game server, forced accounts due to requirement to store, separate save state data or user verification/moderation} are also allowed provided they do not constitute a Sale)
 
 1.7a "Barricades" are a subtype of Obstructions that concerns with the special case of Access of Ingress specifically rather than Access in general
 
