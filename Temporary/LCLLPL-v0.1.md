@@ -151,7 +151,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 5.4 Nothing in this Public License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Licensor or You, including from the legal processes of any jurisdiction or authority. 
 
-5.5 Any and all sentences and contents in square brackets which are on ASCII Hex byte 0x5B and Hex byte 0x5D respectively [Like this, and i will let the set theorist have a headache] in this license, the "Foreword", "TLDR" and "Postamble" are not legally binding, and the section header for 3 implies merely the mechanism of propagation of the license and does not permit or encourage any Covered Works to violate any applicable laws in force as of time of interpretation (such as but not limited to Computer Misuse Act 1990 in the United Kingdom of Great Britain and Northern Ireland or the Computer Crimes Act, No.24 of 2007 in the Democratic Socialist Republic of Sri Lanka, both the example law and example sovereign states exist as of time of writing, and should be substituted by any present day laws and sovereign states or any other sovereign social construct should be used instead in case the states or laws mentioned above ceased to exist)
+5.5 Any and all sentences and contents in square brackets which are on ASCII Hex byte 0x5B and Hex byte 0x5D respectively [Like this, and i will let the set theorist have a headache] in this license, the "Foreword", "TLDR" and "Postamble" are not legally binding, and the section header for 3 implies merely the mechanism of propagation of the license, where the header and the text of the license does not permit or encourage any Covered Works to violate any applicable laws in force as of time of interpretation (such as but not limited to Computer Misuse Act 1990 in the United Kingdom of Great Britain and Northern Ireland or the Computer Crimes Act, No.24 of 2007 in the Democratic Socialist Republic of Sri Lanka, both the example law and example sovereign states exist as of time of writing, and should be substituted by any present day laws and sovereign states or any other sovereign social construct should be used instead in case the states or laws mentioned above ceased to exist)
 
 5.5a However the "Foreword", "TLDR" and "Postamble" may be used as non binding aid to resolve ambiguity in the operating text [if my drafting to account for until the heatdeath somehow failed]
 
@@ -182,7 +182,7 @@ Is it really "Freedom" when because of all the ARR assets bundled or CLA conveni
 
 Is it really "Freedom" when Zorin Pro bundles foss apps to sell as a pro version when one could download for free?
 
-Is it really "Freedom" when microsoft takes from vscode puts proprietary bits and put proprietary extensions that are useful on market place?
+Is it really "Freedom" when microsoft takes from vscode puts proprietary bits and put proprietary extensions that are useful on market place even if vscodium exist?
 
 Is it really "Freedom" when you need to waive your biometrics just to chat because roblox or discord couldnt bother to pay enough humans to keep their own platform safe and couldnt bother to even check report when for decades most other platforms didnt have such issues because they did moderation?
 
