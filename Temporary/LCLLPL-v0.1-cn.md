@@ -99,7 +99,7 @@ F r e e W i l l (Liberum Arbitrium) - the CAPACITY and ABILITY of one to make a 
 
 1.11 "Licensee" "You" is the entity that is subject to this license
 
-1.12 "Host" is defined as the service of providing the infrastructure allowing a User to Access a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
+1.12 "Host" "Hosting" is defined as the service of providing the infrastructure allowing a User to Ingress a Work including indirectly, excluding passive facilitators of transmission that exist irrespective of the existence of the Covered Work (such as but not limited to ISP, CDN, DNS) [hello affero]
 
 1.13 "Hex" is defined by the hexadecimal numeral system also known as Base-16 or 2^4 where each digit can contain values 0123456789ABCDEF where A to F represents 10 to 15
 
